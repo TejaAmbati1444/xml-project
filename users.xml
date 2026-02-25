@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xml" href="users.xsl"?>
+
+<Users>
+    <User>
+        <ID>1</ID>
+        <Name>Rahul Kumar</Name>
+        <Role>Student</Role>
+        <Department>CSE</Department>
+        <Email>rahul@gmail.com</Email>
+    </User>
+
+    <User>
+        <ID>2</ID>
+        <Name>Anjali Sharma</Name>
+        <Role>Faculty</Role>
+        <Department>ECE</Department>
+        <Email>anjali@gmail.com</Email>
+    </User>
+
+    <User>
+        <ID>3</ID>
+        <Name>Vikram Rao</Name>
+        <Role>Student</Role>
+        <Department>EEE</Department>
+        <Email>vikram@gmail.com</Email>
+    </User>
+
+    <User>
+        <ID>4</ID>
+        <Name>Priya Reddy</Name>
+        <Role>Faculty</Role>
+        <Department>IT</Department>
+        <Email>priya@gmail.com</Email>
+    </User>
+
+    <User>
+        <ID>5</ID>
+        <Name>Karthik Singh</Name>
+        <Role>Student</Role>
+        <Department>MECH</Department>
+        <Email>karthik@gmail.com</Email>
+    </User>
+
+    <User>
+        <ID>6</ID>
+        <Name>Meena Das</Name>
+        <Role>Faculty</Role>
+        <Department>CIVIL</Department>
+        <Email>meena@gmail.com</Email>
+    </User>
+
+    <User>
+        <ID>7</ID>
+        <Name>Arjun Patel</Name>
+        <Role>Student</Role>
+        <Department>CSE</Department>
+        <Email>arjun@gmail.com</Email>
+    </User>
+
+    <User>
+        <ID>8</ID>
+        <Name>Sneha Iyer</Name>
+        <Role>Faculty</Role>
+        <Department>ECE</Department>
+        <Email>sneha@gmail.com</Email>
+    </User>
+
+    <User>
+        <ID>9</ID>
+        <Name>Rohan Gupta</Name>
+        <Role>Student</Role>
+        <Department>IT</Department>
+        <Email>rohan@gmail.com</Email>
+    </User>
+
+    <User>
+        <ID>10</ID>
+        <Name>Divya Nair</Name>
+        <Role>Faculty</Role>
+        <Department>EEE</Department>
+        <Email>divya@gmail.com</Email>
+    </User>
+</Users>
